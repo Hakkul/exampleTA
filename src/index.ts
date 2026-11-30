@@ -11,6 +11,7 @@
  * Learn more at https://developers.cloudflare.com/workers/
  */
 
+// backend yang menerima request dari frontend
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
 		const url = new URL(request.url);
